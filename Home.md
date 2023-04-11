@@ -1,0 +1,17 @@
+Welcome to the CyberFurby wiki!
+
+# Project Introduction
+
+I have an original 1998 Tiger Electronics Furby, I have been learning how to do more things with Python, 3d printing, and electronics recently, I also have an overwhelmng need to do the occasional project that makes no sense whatsoever.
+
+Welcome to ths Cyber Furby project!
+
+
+
+# Scope
+
+I would like the end product of this project to look mostly identical to the original look of the Furby. That's essentially the only bit of scope that I'm solid on. I am willing to bend that slightly too, for instance I do anticipate needing a cooling solution and one of my initial ideas is to raise the base slightly to allow for some air flow. Any changes like this I would like to keep subtle enough that they can be overlooked at a glance. 
+
+Literally everything else is on the table. My constraints are mainly going to be internal space but if space can be found, I am interested in adding literally any feature. 
+
+## Features 
