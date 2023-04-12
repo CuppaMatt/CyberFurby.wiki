@@ -6,7 +6,7 @@ I have an original 1998 Tiger Electronics Furby, I have been learning how to do 
 
 Welcome to ths Cyber Furby project!
 
-
+![An image of the Cyber Furby before project start](https://github.com/CuppaMatt/CyberFurby/blob/main/Images/Initial%20Project%20State.png?raw=true)
 
 # Scope
 
@@ -15,3 +15,9 @@ I would like the end product of this project to look mostly identical to the ori
 Literally everything else is on the table. My constraints are mainly going to be internal space but if space can be found, I am interested in adding literally any feature. 
 
 ## Features 
+
+### Basics
+
+* Digital Brain
+A Raspberry Pi Zero will be the brains of our Cyber boi. During development I will be using a Zero W as it’s what I have on hand but when the supply chain lets up I plan to upgrade to a Zero 2 W. 
+* 
