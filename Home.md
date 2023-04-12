@@ -19,5 +19,13 @@ Literally everything else is on the table. My constraints are mainly going to be
 ### Basics
 
 * Digital Brain
+
 A Raspberry Pi Zero will be the brains of our Cyber boi. During development I will be using a Zero W as it’s what I have on hand but when the supply chain lets up I plan to upgrade to a Zero 2 W. 
-* 
+
+* Phenomenal Cosmic Power
+
+Well, enough to keep the Cyber boi going. We’re looking at an internal LiPo battery here not cold fusion (yet). The battery should have power management for the Pi with UPS capability and a safe protected charging circuit so the battery doesn’t have to be removed for charging. 
+
+* Control over Time itself!
+
+Which is to say that, as I wish for this to be somewhat capable of being moved around while powered, our Cyber Boi should have some sort of real time clock (RTC) in order to maintain his knowledge of the flow of linear time as he contemplates the infinity of the multiverse as it flows around us. 
