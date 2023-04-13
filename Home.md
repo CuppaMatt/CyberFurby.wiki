@@ -29,3 +29,19 @@ Well, enough to keep the Cyber boi going. We’re looking at an internal LiPo ba
 * Control over Time itself!
 
 Which is to say that, as I wish for this to be somewhat capable of being moved around while powered, our Cyber Boi should have some sort of real time clock (RTC) in order to maintain his knowledge of the flow of linear time as he contemplates the infinity of the multiverse as it flows around us. 
+
+* The Power to Move You!
+
+By you, we are of course meaning the ears, eyes, and beak that make up the original Furby movement. This will have to be re-engineered mostly from scratch as a good amount of the insides is a whole lot of gears as things stand. We’re not going to have room for that. But the plan is to have a motor control board that can be used to drive the movement and hopefully we can figure out some attach points to make the motors both fit and be able to move just as well as the Furby originally could. 
+
+* The Voice of an Angel
+
+What’s a Furby without the power to make amazingly profound proclamations in Furbish? Nothing, that’s what. We’ll get a speaker of some kind in there somehow. 
+
+* Ears to the Ground
+
+I mean, they don’t have to be to the ground but it would be great if we had a microphone in there capable of picking up voice. I heavily suspect that the quality of the input will be awful as it will be through fur but heck, we can try!
+
+* Sight Beyond Sight
+
+A camera, simple as that. Ideally I’d like to fit it in the sensor slab above the Furby’s eyes where the original light sensor was. This is another one where I heavily suspect space and size limitations will not be our friends. 
